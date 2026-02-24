@@ -1,4 +1,4 @@
-# [← Среды разработки](Среды разработки)
+# [← Среды разработки](https://github.com/ErnestMatskevich/kb-knowledge/wiki/%D0%A1%D1%80%D0%B5%D0%B4%D1%8B-%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B8-(IDE))
 
 # VS Code — пропала кнопка запуска кода
 
