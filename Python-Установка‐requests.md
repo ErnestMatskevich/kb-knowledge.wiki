@@ -33,4 +33,7 @@ pip install requests-*.whl
 ## Альтернатива
 Использовать встроенный модуль `urllib.request` 
 
+💬 Обсуждение: https://github.com/ErnestMatskevich/kb-knowledge/issues/1
+
+
 
