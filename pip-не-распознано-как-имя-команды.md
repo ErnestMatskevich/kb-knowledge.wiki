@@ -1,4 +1,4 @@
-← [Python](Python)
+# [← Python](Python)
 
 # pip не распознано как имя команды
 
