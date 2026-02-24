@@ -63,4 +63,4 @@ py -m pip install pillow
 - [PYTHON инструкция по установке.pdf](https://github.com/user-attachments/files/25524041/PYTHON.pdf)
 - [Инструкция по установке IDE.pdf](https://github.com/user-attachments/files/25524072/IDE.pdf)
 
-💬 Обсуждение проблемы: 
+💬 Обсуждение проблемы: https://github.com/ErnestMatskevich/kb-knowledge/issues/2
