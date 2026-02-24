@@ -1,4 +1,4 @@
-# ← [Python](Python)
+# [← Python](Python)
 
 # Установка requests в условиях ограниченной сети
 
