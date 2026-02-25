@@ -102,7 +102,7 @@ pip install --upgrade certifi
 
 ⚠️ Может не помочь, если проблема именно в локальных сертификатах сети.
 
-Обсуждение: https://github.com/ErnestMatskevich/kb-knowledge/issues/5
+**Обсуждение**: https://github.com/ErnestMatskevich/kb-knowledge/issues/5
 
 ### Ключевые слова
 
